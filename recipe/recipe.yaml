@@ -1,5 +1,5 @@
 context:
-  version: "1.6.8"
+  version: "1.6.9"
 
 package:
   name: fastapi-mail
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastapi-mail/fastapi_mail-${{ version }}.tar.gz
-  sha256: ba8a6e85ed494b7b578ddc9247592df9fd9006b6bc80ad29851d0820c9434270
+  sha256: bcff1a0e0ed8b00fe92ec9b298b3e053e140dfbd3b3915554a3e092657048be8
 
 build:
   number: 0
